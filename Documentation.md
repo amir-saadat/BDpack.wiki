@@ -1,4 +1,4 @@
-Installation and Running
+
 
 User inputs
 

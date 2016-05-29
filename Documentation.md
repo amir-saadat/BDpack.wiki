@@ -1,5 +1,5 @@
-# Installation and Running
+Installation and Running
 
-# User inputs
+User inputs
 
-# Tutorials
+Tutorials

@@ -2,7 +2,7 @@
 
 The program uses intel math kernel library (MKL), i.e., levels 1-3 of MKL_BLAS and MKL_LAPACK to perform the large scale linear algebra. In particular, GBMV is used for banded matrix-vector products. SYMV and SYMM are used for cases in which one of the operands is a symmetric matrix, TRMV and TRMM are used when one of the operands is a triangular matrix, and GEMV, GEMM are called for the general matrix-vector and matrix-matrix multiplication, respectively. The QR factorization involved in the block Lanczos algorithm is done by GEQRF from the MKL_LAPACK followed by ORGQR. The Cholesky decomposition is performed with the POTRF routine. 
 
-MKL can be accessed free of charge for individual use. Please conduct the [intel free software tools](https://software.intel.com/en-us/qualify-for-free-software) for more information. 
+MKL can be accessed free of charge for individual use. Please consult the [intel free software tools](https://software.intel.com/en-us/qualify-for-free-software) for more information. 
 Due to extensive application of MKL, the package works best if `mpif90` is used with intel fortran compiler. However, gnu compiler can be used as well.
 
 To install the package, the user has to make sure that MKL is installed properly. The root directory of MKL should be automatically saved in the macro `MKLROOT` which can be checked by typing `echo $MKLROOT`. Otherwise, it will be specified explicitly.
@@ -30,6 +30,10 @@ $ export OMPI_FC=gfortran
 3- The final step is to compile the codes which are located in the `src` directory. Simply type in the `src` directory:
 ```bash
 $ make
+```
+4- The auxiliary codes (which are used in the [tutorials](https://github.com/amir-saadat/BDpack/wiki/Tutorials)) are located in the `src/utils` directory. In the `src` directory, type:
+```bash
+$ make utils
 ```
 # Running BDpack projects
 

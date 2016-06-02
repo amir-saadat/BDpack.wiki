@@ -24,7 +24,7 @@ The probability distribution functions of end-to-end distance and segmental leng
 
 The PDF results will be stored in `PQee.dat` and `PQspr.dat` for end-to-end distance and spring length, respectively.
 
-![Fig.1 ](https://github.com/amir-saadat/BDpack/tree/master/projects/example_1/data/pdf.png)
+<img src="https://github.com/amir-saadat/BDpack/blob/master/projects/example_1/data/pdf.png" width="500">
 
 As expected a Gaussian distribution is obtained. Moreover, the PDF for segmental length is equivalent to the results of Fig. 1 reported by [Herrchen and &Ouml;ttinger (1997)](doi:10.1016/S0377-0257(96)01498-X).
 
@@ -47,7 +47,7 @@ File name | Content
 Note that all material functions are in nondimensional form [[Saadat and Khomami (2014)](http://dx.doi.org/10.1063/1.4873999)]. The exact same simulations were performed by [Zylka and &Ouml;ttinger (1989)](http://dx.doi.org/10.1063/1.456690). BDpack results are in excellent agreement with 
 Figs. 1, 2, and 3 of their article.
 
-![Fig.2 ](https://github.com/amir-saadat/BDpack/tree/master/projects/example_2/data/dumbell.png)
+<img src="https://github.com/amir-saadat/BDpack/blob/master/projects/example_2/data/dumbell.png" width="300">
 
 
 
@@ -93,4 +93,4 @@ and steady state fractional extension:
   $mpirun -np <No. processes> ../../bin/BDpack inp3.dat
 ```
 
-![Fig.3 ](https://github.com/amir-saadat/BDpack/tree/master/projects/example_2/data/cs.png)
+<img src="https://github.com/amir-saadat/BDpack/blob/master/projects/example_3/data/cs.png" width="500">

@@ -1,6 +1,4 @@
-Copyright (C) 2013 - 2016:
-
-Material Research and Innovation Laboratory (MRAIL), University of Tennessee-Knoxville
+Copyright (C) 2013 - 2016.
 
 BDpack is free software: you can redistribute it and/or modify
 it under the terms of the GNU General Public License as published by

@@ -1,4 +1,4 @@
-**Please cite the following reference if BDpack was useful:**
+**Please cite the following references if BDpack was useful:**
 
 * Infinitely dilute polymer solution
 

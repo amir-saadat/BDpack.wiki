@@ -1,1 +1,1 @@
-Welcome to the BDpack wiki!
+ [[my internal link|internal-ref]]

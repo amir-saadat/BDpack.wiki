@@ -12,8 +12,11 @@ It is important to compile BDpack with the same compilers which are used for mak
 # Step by step installation
 
 BDpack has been tested on several machines using OpenMPI MPI fortran compiler, `mpif90`. For complete installation of the package, the following steps should be performed:
+1- Download the zip or tar file to the destination directory on your Linux machine.
 
-1- Make sure that `mpif90` is installed on your machine:
+2- Unzip or untar the package.
+
+3- Make sure that `mpif90` is installed on your machine:
 ```
 $ mpif90 --version
 ```
@@ -25,13 +28,13 @@ and for gnu compiler, use:
 ```
 $ export OMPI_FC=gfortran
 ```
-2- In any directory, type `$echo $MKLROOT`. If no address is returned for root directory of MKL, `MKLROOT` should be explicitly specified in `make.inc`.
+4- In any directory, type `$echo $MKLROOT`. If no address is returned for root directory of MKL, `MKLROOT` should be explicitly specified in the file `make.inc` which locates in `src` directory of the package. In other words, modify the `MKLROOT` line by uncommenting it and typing the address of MKL: i.e., `MKLROOT = <Address of MKL>`.
 
-3- To compile the codes which are located in the `src` directory. Simply type in the `src` directory:
+5- To compile the codes which are located in the `src` directory, simply type in the `src` directory:
 ```bash
 $ make
 ```
-4- The auxiliary codes (which are used in the [[Tutorials|https://github.com/amir-saadat/BDpack/wiki/Tutorials]]) are located in the `src/utils` directory. In the `src` directory, type:
+6- The auxiliary codes (which are used in the [[Tutorials|https://github.com/amir-saadat/BDpack/wiki/Tutorials]]) are located in the `src/utils` directory. In the `src` directory, type:
 ```bash
 $ make utils
 ```

@@ -15,7 +15,7 @@ BDpack has been tested on several machines using OpenMPI MPI fortran compiler, `
 
 1- Download the zip or tar file to the destination directory on your Linux machine.
 
-2- Unzip or untar the package to a directoru named BDpack, for instance:
+2- Unzip or untar the package to a directory named BDpack, for instance:
 
 ```
 mkdir ./BDpack | tar xf <tar file> -C ./BDpack --strip-components=1
@@ -49,7 +49,7 @@ $ make utils
 
 2- The program can get started in any directory which contains `BDpack` and `input.dat` files and `data` directory by using the standard run command of the OpenMPI:
 ```bash
-$ mpirun -np x BDpack.exe
+$ mpirun -np <No. processes> BDpack/bin/BDpack
 ```
 with x replaced by the number of processes.
 

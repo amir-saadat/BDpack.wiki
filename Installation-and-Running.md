@@ -25,13 +25,13 @@ and for gnu compiler, use:
 ```
 $ export OMPI_FC=gfortran
 ```
-2- If `MKLROOT` is not recognized, it should be explicitly specified in `make.inc`.
+2- In any directory, type `$echo $MKLROOT`. If no address is returned for root directory of MKL, `MKLROOT` should be explicitly specified in `make.inc`.
 
 3- The final step is to compile the codes which are located in the `src` directory. Simply type in the `src` directory:
 ```bash
 $ make
 ```
-4- The auxiliary codes (which are used in the [tutorials](https://github.com/amir-saadat/BDpack/wiki/Tutorials)) are located in the `src/utils` directory. In the `src` directory, type:
+4- The auxiliary codes (which are used in the [[tutorials|https://github.com/amir-saadat/BDpack/wiki/Tutorials]] are located in the `src/utils` directory. In the `src` directory, type:
 ```bash
 $ make utils
 ```

@@ -5,7 +5,7 @@ The program uses intel math kernel library (MKL), i.e., levels 1-3 of MKL_BLAS a
 MKL can be accessed free of charge for individual use. Please consult the [intel free software tools](https://software.intel.com/en-us/qualify-for-free-software) for more information. 
 Due to extensive application of MKL, the package works best if `mpif90` is used with intel fortran compiler. However, gnu compiler can be used as well.
 
-To install the package, the user has to make sure that MKL is installed properly. The root directory of MKL should be automatically saved in the macro `MKLROOT` which can be checked by typing `echo $MKLROOT`. Otherwise, it will be specified explicitly.
+To install the package, the user has to make sure that MKL is installed properly. The root directory of MKL should be automatically saved in the macro `MKLROOT` which can be checked by typing `echo $MKLROOT`. Otherwise, it will be specified explicitly as explained in the step by step installation below.
 
 It is important to compile BDpack with the same compilers which are used for making MKL libraries `mkl_blas95_lp64.a` and `mkl_lapack95_lp64.a`. This can be done very easily by recompiling the modules `mkl95_blas` and `mkl95_lapack` which are located in `interfaces/blas95` and `interfaces/lapack95` of MKL root directory, respectively.
 
@@ -27,11 +27,11 @@ $ export OMPI_FC=gfortran
 ```
 2- In any directory, type `$echo $MKLROOT`. If no address is returned for root directory of MKL, `MKLROOT` should be explicitly specified in `make.inc`.
 
-3- The final step is to compile the codes which are located in the `src` directory. Simply type in the `src` directory:
+3- To compile the codes which are located in the `src` directory. Simply type in the `src` directory:
 ```bash
 $ make
 ```
-4- The auxiliary codes (which are used in the [[tutorials|https://github.com/amir-saadat/BDpack/wiki/Tutorials]] are located in the `src/utils` directory. In the `src` directory, type:
+4- The auxiliary codes (which are used in the [[Tutorials|https://github.com/amir-saadat/BDpack/wiki/Tutorials]]) are located in the `src/utils` directory. In the `src` directory, type:
 ```bash
 $ make utils
 ```

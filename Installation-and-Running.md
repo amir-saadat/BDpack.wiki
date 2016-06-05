@@ -33,7 +33,7 @@ and for gnu compiler, use:
 ```
 $ export OMPI_FC=gfortran
 ```
-4- In any directory, type `$echo $MKLROOT`. If no address is returned for root directory of MKL, `MKLROOT` should be explicitly specified in the file `make.inc` which locates in `src` directory of the package. In other words, modify the `MKLROOT` line by uncommenting it and typing the address of MKL: i.e., `MKLROOT = <Address of MKL>`.
+4- In any directory, type `$echo $MKLROOT`. If no address is returned for root directory of MKL, `MKLROOT` should be explicitly specified in the file `make.inc` which locates in `src` directory of the package. In other words, modify the `MKLROOT` line in `make.inc` file by uncommenting it and typing the address of MKL: i.e., `MKLROOT = <Address of MKL>`.
 
 5- To compile the codes which are located in the `src` directory, simply type in the `src` directory:
 ```bash
@@ -49,7 +49,7 @@ $ make utils
 
 2- The program can get started in any directory which contains `BDpack` and `input.dat` files and `data` directory by using the standard run command of the OpenMPI:
 ```bash
-$ mpirun -np <No. processes> BDpack/bin/BDpack
+$ mpirun -np x BDpack/bin/BDpack
 ```
 with x replaced by the number of processes.
 

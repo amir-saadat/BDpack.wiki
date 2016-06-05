@@ -15,10 +15,10 @@ BDpack has been tested on several machines using OpenMPI MPI fortran compiler, `
 
 1- Download the zip or tar file to the destination directory on your Linux machine.
 
-2- Unzip or untar the package to a directoru named BDpack,
+2- Unzip or untar the package to a directoru named BDpack, for instance:
 
 ```
-$unzip <zipped file> -d BDpack
+mkdir ./BDpack | tar xf <tar file> -C ./BDpack --strip-components=1
 ```
 
 3- Make sure that `mpif90` is installed on your machine:

@@ -37,15 +37,15 @@ $ make utils
 ```
 # Running BDpack projects
 
-1- Upon proper installation of the program, the executable file `BDpack.exe` is built in `projects` directory.
+1- Upon proper installation of the program, the executable file `BDpack` is built in `BDpack/bin/` directory.
 
-2- The program can get started in any directory which contains `BDpack.exe` and `input.dat` files and `data` directory by using the standard run command of the OpenMPI:
+2- The program can get started in any directory which contains `BDpack` and `input.dat` files and `data` directory by using the standard run command of the OpenMPI:
 ```bash
 $ mpirun -np x BDpack.exe
 ```
 with x replaced by the number of processes.
 
-3- A sample form of `input.dat` is provided in `projects` directory. The parameters are specified with their names followed by a separator `:` and their values:
+3- For practice on how to use BDpack, several examples are provided in `BDpack/projects/`. A sample form of `input.dat` can be found in given examples. The parameters are specified with their names followed by a separator `:` and their values:
 ```bash
 driver        : dilute_bs
 #---------------------------------------

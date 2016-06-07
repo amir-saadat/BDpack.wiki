@@ -14,6 +14,8 @@ It is possible that you have `MPI` libraries installed, but you need to `export`
 
 It is essential to compile BDpack with the same (or compatible) compiler which is used for making MPI libraries. Please consult [Open MPI website](https://www.open-mpi.org/) if you wish to recompile the MPI libraries.
 
+If there are more than one version of intel compiler on you machine and you wish to use a specific one, consider using `$ source <Address to intel>/bin/ifortvars.sh intel64`. The same result can be achieved for GNU compilers using `update-alternatives` command. 
+
 * **Intel math kernel library (MKL)**:
 
 The BDpack program uses MKL, i.e., levels 1-3 of MKL_BLAS and MKL_LAPACK to perform the large scale linear algebra.

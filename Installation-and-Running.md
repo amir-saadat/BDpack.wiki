@@ -27,7 +27,7 @@ To install the package, the user has to make sure that MKL is installed properly
 
 It is essential to compile BDpack with the same (or compatible) compiler which is used for making MKL libraries `mkl_blas95_lp64.a` and `mkl_lapack95_lp64.a`. Otherwise, these two libraries should be recompiled using the appropriate source codes which are located in `interfaces/blas95` and `interfaces/lapack95` subdirectory of MKL root directory, respectively.
 
-Moreover, due to dependency of fortran `.mod` files on compiler type and version, the files `blas95.mod`, `lapack95.mod`, 'f95_precision.mod' may need to be regenerated and transferred to `<MKL root>/include/intel64/lp64/`. This can be done by compiling `blas.f90` and `lapack.f90` files which can be accessed in `<MKL root>/include`.
+Moreover, due to dependency of fortran `.mod` files on compiler type and version, the files `blas95.mod`, `lapack95.mod`, `f95_precision.mod` may need to be regenerated and transferred to `<MKL root>/include/intel64/lp64/`. This can be done by compiling `blas.f90` and `lapack.f90` files which can be accessed in `<MKL root>/include`.
 
 ### Step by step installation
 

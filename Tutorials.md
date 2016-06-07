@@ -1,6 +1,6 @@
 This tutorial, provides practical examples in Brownian dynamics simulation of polymeric solutions. It is aimed to  clearly show the steps of the simulations using the package. Moreover, it will be shown that BDpack results are in excellent agreement with analytical formulations as well as BD simulations of flexible and semi-flexible chains available in the literature.
 
-# Example 1: Equilibrium distribution of segmental length and end-to-end distance:
+### Example 1: Equilibrium distribution of segmental length and end-to-end distance:
 
 In this example, an ensemble of 1000 bead-spring chains with 20 springs under equilibrium condition is simulated. The chains are in *theta*-solvent (EV is not present) and are under free-draining condition (HI is not present). The entropic force between the beads is considered to follow *Hookean* force-law. The input file for this example is provided in `BDpack/projects/example_1/`. In this directory, type:
 
@@ -28,7 +28,7 @@ The PDF results will be stored in `PQee.dat` and `PQspr.dat` for end-to-end dist
 
 As expected a Gaussian distribution is obtained. Moreover, the PDF for segmental length is equivalent to the results of Fig. 1 reported by [Herrchen and &Ouml;ttinger (1997)](doi:10.1016/S0377-0257(96)01498-X).
 
-# Example 2: Simulations of Hookean dumbells in the presence of HI:
+### Example 2: Simulations of Hookean dumbells in the presence of HI:
 
 In this example, various material functions for an ensemble of 50000 Hookean dumbells with hydrodynamic interaction in theta-solvent under steady shear flow are predicted. The pre-averaged Oseen-Burgers (Zimm) tensor and Rotne-Prager-Yamakawa (RPY) tensor with *h**=0.15 are assumed. The input file for this example is provided in `BDpack/projects/example_2/`. In this directory, type:
 
@@ -51,7 +51,7 @@ Figs. 1, 2, and 3 of their article.
 
 
 
-# Example 3: Fractional extension of DNA in planar elongational flow:
+### Example 3: Fractional extension of DNA in planar elongational flow:
 
 In this example, the transient fractional extension and the steady state value of fractional extension at different flow strength is evaluated and compared with experimental and simulation results reported by [Schroeder *et al.* (2004)](http://pubs.acs.org/doi/abs/10.1021/ma049461l).
 

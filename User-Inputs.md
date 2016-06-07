@@ -8,7 +8,7 @@ In what follows, the parameter description of different drivers will be given in
 
 The governing equations and numerical algorithms for infinitely dilute solution which is used in BDpack can be found in [our recent article; Saadat and Khomami (2014)](http://dx.doi.org/10.1063/1.4873999).
 
-1- **Configuration parameters**
+* **Configuration parameters**
 
 Parameter | Description | Type | Default
 --------- | ----------- | ---- | -------
@@ -19,7 +19,7 @@ Arms      | (Only **Comb** topology) the first entry is the number of arms follo
 nseg_ar   | (Only **Comb** topology) number of segments in arms | integer | U
 Rel-Model | the model which accounts for dimensionless longest relaxation time: **Rouse**, **Zimm**, **Tanner**, and **Self** are the options. If **Self** is selected, its value should be provided as the next entry | character | Rouse
 
-- **Stochastic differential equation (SDE) parameters**
+* **Stochastic differential equation (SDE) parameters**
 
 Parameter | Description | Type | Default
 --------- | ----------- | ---- | -------
@@ -34,7 +34,7 @@ PrScale   | A factor >=1 which increases the precision of look-up table | intege
 CoM       | tracking center of mass | logical | FALSE
 CoHR      | tracking center of hydrodynamic resistance | logical | FALSE
 
-- **Force parameters**
+* **Force parameters**
 
 The force-extension relation is obtained based on flexibility of the macromolecules in solution. For flexible chains, Hookean,, FENE, ILCCP, and RWS are the alternatives. ILCCP stands for Cohen's Pade approximation to inverse Langevin function and RWS is the random walk spring model proposed by [Underhill and Doyle (2004)](http://dx.doi.org/10.1122/1.2008294). For semi-flexible chains, approxiamtion models to real worm-like chain are used, e.g., WLC_MS, WLC_UD proposed by [Marko and Siggia (1995)](http://pubs.acs.org/doi/abs/10.1021/ma00130a008) and [Underhill and Doyle (2006)](http://dx.doi.org/10.1122/1.2206713), respectively.
 
@@ -46,7 +46,7 @@ N_Ks      | (Only **RWS** and **WLC_UD** models)  number of Kuhn steps per sprin
 b         | squared maximum dimensionless length of the springs | real | U
 EXT-Force | if external force is applied to the ends of the chain (constant force ensemble) followed with the value of the force if the first entry is TRUE | logical/real | FALSE
 
-- **(Non)equilibrium parameters**
+* **(Non)equilibrium parameters**
 
 Parameter  | Description | Type | Default
 ---------- | ----------- | ---- | -------
@@ -54,7 +54,7 @@ Flow-Type  | the type of external applied flow: **1**: equilibrium, **2**: shear
 nWi        | total number of Weissenberg numbers (*Wi*) to be considered. | integer | 1
 Wi         | the range of *Wi*, initial and final values and the method of spacing (**Linear** or **Log**) | real/character | 0.0
 
-- **Hydrodynamic interaction (HI) parameters**
+* **Hydrodynamic interaction (HI) parameters**
 
 Parameter  | Description | Type | Default
 ---------- | ----------- | ---- | -------
@@ -68,7 +68,7 @@ AveIter-rep| (Only if *h** is nonzero and DecompMeth is **Lanczos** or **Chebysh
 errormin   | (Only if *h** is nonzero and DecompMeth is **Lanczos** or **Chebyshev**) the minimum error used in iteration procedure | real | 1.e-2
 upfactr    | (Only if *h** is nonzero and DecompMeth is **Lanczos** or **Chebyshev**) the update frequency of initial value of iteration number in units of number of columns (ncols) | integer | 50
 
-- **Excluded volume (EV) parameters**
+* **Excluded volume (EV) parameters**
 
 Parameter  | Description | Type | Default
 ---------- | ----------- | ---- | -------
@@ -78,7 +78,7 @@ dstar       | (Only if EVForceLaw is **Gauss**) the EV potential broadness for s
 LJ-Par      | (Only if EVForceLaw is **LJ**) there are 4 entries which are dimensionless ![equation](https://latex.codecogs.com/gif.latex?%5Cepsilon%2C%20%5Csigma%2C) truncation and cutoff radii, respectively. Note that ![equation](https://latex.codecogs.com/gif.latex?%5Cepsilon) is nondimensionalized with ![equation](https://latex.codecogs.com/gif.latex?k_BT) | real | U
 minNonBond  | (Only if EVForceLaw is not **NoEV**) the minimum distance between the beads along the chain to count the EV potential | integer | 1
 
-- **Output parameters**
+* **Output parameters**
 
 The program gives the user the option to extract configurational information, e.g., end-to-end distance, average segmental length, rheological material functions from the simulation. Also, the radius of gyration and the average cosine of the neighboring springs can also be obtained automatically using BDpack. Note that if SDE parameters CoM and CoHR are TRUE, the diffusivity of center of mass and center of hydrodynamic resistance are calculated in the program. Any further post processing is possible by using the dumped files {R.equil.dat, CoM.equil.dat} for equilibrium or {R.final.dat, CoM.final.dat} for nonequilibrium condition. The file which starts with R stores the bead to center of mass of all beads of all chains and the other file stores the center of mass position vectors of all chains. The user also has the option to dump configuration of the chains at specific strains.
 

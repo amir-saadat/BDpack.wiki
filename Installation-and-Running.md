@@ -1,7 +1,7 @@
 
 In what follows, the terminology `< >` is used to specify the parts that should be filled by user.
 
-# Dependencies
+### Dependencies
 
 * **MPI compiler**:
 
@@ -29,7 +29,7 @@ It is essential to compile BDpack with the same (or compatible) compiler which i
 
 Moreover, due to dependency of fortran `.mod` files on compiler type and version, the files `blas95.mod`, `lapack95.mod`, 'f95_precision.mod' may need to be regenerated and transferred to `<MKL root>/include/intel64/lp64/`. This can be done by compiling `blas.f90` and `lapack.f90` files which can be accessed in `<MKL root>/include`.
 
-# Step by step installation
+### Step by step installation
 
 For complete installation of the package, the following steps should be performed:
 
@@ -63,7 +63,7 @@ $ make
 ```bash
 $ make utils
 ```
-# Running BDpack projects
+### Running BDpack projects
 
 1- Upon proper installation of the program, the executable file `BDpack` is built in `<BDpack root>/bin/` directory.
 

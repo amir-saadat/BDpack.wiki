@@ -1,24 +1,42 @@
+
+In what follows, the terminology `< >` is used to specify the parts that should be filled by user.
+
 # Dependencies
 
-The program uses intel math kernel library (MKL), i.e., levels 1-3 of MKL_BLAS and MKL_LAPACK to perform the large scale linear algebra.
+1. MPI compiler:
 
-MKL can be accessed free of charge for individual use. Please consult the [intel free software tools](https://software.intel.com/en-us/qualify-for-free-software) for more information. 
-Due to extensive application of MKL, the package works best if `mpif90` is used with intel fortran compiler. However, gnu compiler can be used as well.
+BDpack is parallelized using MPI and has been tested on several machines using OpenMPI MPI fortran compilers. Therefore, the user needs to make sure that the MPI libraries are installed on the machine. You can check whether you have it installed by typing:
 
-To install the package, the user has to make sure that MKL is installed properly. The root directory of MKL should be automatically saved in the macro `MKLROOT` which can be checked by typing `echo $MKLROOT`. Otherwise, it will be specified explicitly as explained in the step by step installation below.
+```
+$ mpif90 --version
+```
+It is possible that you have `MPI` libraries installed, but you need to `export` the address to the directory `bin` which contains the binary files of `MPI` implementation. Equivalently, the explicit address can be used when an MPI binary file is invoked, i.e., `<Address to the bin directory of MPI>/mpif90 --version`. The base level compiler of `mpif90` can be intel compiler `ifort` or GNU compiler `gfortran` or any other compiler. You can switch between the two by using `$ export OMPI_FC=<The desired compiler>`. For more recent Open MPI library versions, `mpiifort` is used for intel compiler and `mpif90` is considered for GNU compiler. Please consult [Open MPI website](https://www.open-mpi.org/) to get the most updated information in this regard. In the rest of this documenation, it is assumed that `mpif90` is used as MPI compiler.
 
-It is important to compile BDpack with the same compilers which are used for making MKL libraries `mkl_blas95_lp64.a` and `mkl_lapack95_lp64.a`. This can be done very easily by recompiling the modules `mkl95_blas` and `mkl95_lapack` which are located in `interfaces/blas95` and `interfaces/lapack95` of MKL root directory, respectively.
+It is essential to compile BDpack with the same (or compatible) compiler which is used for making MPI libraries. Please consult [Open MPI website](https://www.open-mpi.org/) if you wish to recompile the MPI libraries.
+
+2. Intel math kernel library (MKL)
+
+The BDpack program uses MKL, i.e., levels 1-3 of MKL_BLAS and MKL_LAPACK to perform the large scale linear algebra.
+
+MKL can be accessed free of charge for individual use. Please consult the [intel free software tools](https://software.intel.com/en-us/qualify-for-free-software) for more information. For students, the software tools contain MKL and intel compilers.
+Due to extensive application of MKL, the package works best if `mpif90` is used with intel fortran compiler and intel processors. However, gnu compiler can be used as well.
+
+To install the package, the user has to make sure that MKL is installed properly. The root directory of MKL may be automatically saved in the macro `MKLROOT` which can be checked by typing `$ echo $MKLROOT`. If it is note detected, the address to MKL directory will be specified explicitly as explained in the step by step installation below.
+
+It is essential to compile BDpack with the same (or compatible) compiler which is used for making MKL libraries `mkl_blas95_lp64.a` and `mkl_lapack95_lp64.a`. Otherwise, these two libraries should be recompiled using the appropriate source codes which are located in `interfaces/blas95` and `interfaces/lapack95` subdirectory of MKL root directory, respectively.
+
+Moreover, due to dependency of fortran `.mod` files on compiler type and version, the files `blas95.mod`, `lapack95.mod`, 'f95_precision.mod' may need to be regenerated and transferred to `<MKL root>/include/intel64/lp64/`. This can be done by compiling `blas.f90` and `lapack.f90` files which can be accessed in `<MKL root>/include`.
 
 # Step by step installation
 
-BDpack has been tested on several machines using OpenMPI MPI fortran compiler, `mpif90`. For complete installation of the package, the following steps should be performed:
+For complete installation of the package, the following steps should be performed:
 
 1- Download the zip or tar file to the destination directory on your Linux machine.
 
-2- Unzip or untar the package to a directory named BDpack, for instance:
+2- Unzip or untar the package to a directory named BDpack. For instance, for tarball file:
 
 ```
-mkdir ./BDpack | tar xf <tar file> -C ./BDpack --strip-components=1
+$ mkdir ./BDpack | tar -xf <tar file> -C ./BDpack --strip-components=1
 ```
 
 3- Make sure that `mpif90` is installed on your machine:
@@ -33,7 +51,7 @@ and for gnu compiler, use:
 ```
 $ export OMPI_FC=gfortran
 ```
-4- In any directory, type `$echo $MKLROOT`. If no address is returned for root directory of MKL, `MKLROOT` should be explicitly specified in the file `make.inc` which locates in `src` directory of the package. In other words, modify the `MKLROOT` line in `make.inc` file by uncommenting it and typing the address of MKL: i.e., `MKLROOT = <Address of MKL>`.
+4- In any directory, type `$echo $MKLROOT`. If no address is returned for root directory of MKL, `MKLROOT` should be explicitly specified in the file `make.inc` which is located in `src` directory of the package. In other words, modify the `MKLROOT` line in `make.inc` file by uncommenting it and typing the address of MKL: i.e., `MKLROOT = <Address of MKL>`.
 
 5- To compile the codes which are located in the `src` directory, simply type in the `src` directory:
 ```bash
@@ -45,15 +63,15 @@ $ make utils
 ```
 # Running BDpack projects
 
-1- Upon proper installation of the program, the executable file `BDpack` is built in `BDpack/bin/` directory.
+1- Upon proper installation of the program, the executable file `BDpack` is built in `<BDpack root>/bin/` directory.
 
 2- The program can get started in any directory which contains `BDpack` and `input.dat` files and `data` directory by using the standard run command of the OpenMPI:
 ```bash
-$ mpirun -np x BDpack/bin/BDpack
+$ mpirun -np x <BDpack root>/bin/BDpack input.dat
 ```
 with x replaced by the number of processes.
 
-3- For practice on how to use BDpack, several examples are provided in `BDpack/projects/`. A sample form of `input.dat` can be found in given examples. The parameters are specified with their names followed by a separator `:` and their values:
+3- For practice on how to use BDpack, several examples are provided in `<BDpack root>/projects/`. A sample form of `input.dat` can be found in given examples. The parameters are specified with their names followed by a separator `:` and their values:
 ```bash
 driver        : dilute_bs
 #---------------------------------------

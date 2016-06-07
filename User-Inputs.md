@@ -4,7 +4,7 @@ The current version of BDpack provides the tools to simulate polymers in infinit
 
 In what follows, the parameter description of different drivers will be given in detail. In case the parameters are not specified by user, their default values will be set in the program. However, the parameters with U as their default value should be specified by user for proper behavior of the program. Note that the logical parameters are specified with **TRUE** or **FALSE**.
 
-* Infinitely dilute solution using bead-spring model (dilute_bs)
+#### Infinitely dilute solution using bead-spring model (dilute_bs)
 
 The governing equations and numerical algorithms for infinitely dilute solution which is used in BDpack can be found in [our recent article; Saadat and Khomami (2014)](http://dx.doi.org/10.1063/1.4873999).
 

@@ -7,7 +7,8 @@ In what follows, the parameter description of different drivers will be given in
 * Infinitely dilute solution using bead-spring model (dilute_bs)
 
 The governing equations and numerical algorithms for infinitely dilute solution which is used in BDpack can be found in [our recent article; Saadat and Khomami (2014)](http://dx.doi.org/10.1063/1.4873999).
-   + **Configuration parameters**
+
+     + **Configuration parameters**
 
 Parameter | Description | Type | Default
 --------- | ----------- | ---- | -------

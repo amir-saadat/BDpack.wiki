@@ -1,6 +1,6 @@
 ### Description of different drivers
 
-The current version of BDpack provides the tools to simulate polymers in infinitely dilute solutions using bead-spring model (**dilute_bs** driver). However, the codes for semi-dilute/concentrated solutions of bead-spring model and infinitely dilute solutions of bead-rod chains have also been implemented and will be provided in the later versions of the package.
+BDpack provides the tools to simulate polymers in infinitely dilute solutions using bead-spring model (**dilute_bs** driver) as well as interacting macromolecules in semi-dilue solutions (**semidilute_bs** driver). However, the codes for infinitely dilute solutions of bead-rod chains have also been implemented and will be provided in the later versions of the package.
 
 In what follows, the parameter description of different drivers will be given in detail. In case the parameters are not specified by user, their default values will be set in the program. However, the parameters with U as their default value should be specified by user for proper behavior of the program. Note that the logical parameters are specified with **TRUE** or **FALSE**.
 

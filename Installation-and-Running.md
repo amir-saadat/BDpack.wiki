@@ -5,7 +5,7 @@ In what follows, the terminology `< >` is used to specify the parts that should 
 
 * **Compiling MPI program**:
 
-BDpack is parallelized using MPI and has been tested on several machines using Open MPI wrappers. Therefore, the user needs to make sure that the Open MPI libraries are installed on the machine. You can check whether you have it installed by typing, for instance:
+BDpack is parallelized using MPI and has been tested on several machines using Open MPI wrapper compiler `mpif90`. Therefore, the user needs to make sure that the Open MPI libraries are installed on the machine. You can check whether you have it installed by typing, for instance:
 
 ```
 $ mpif90 --version

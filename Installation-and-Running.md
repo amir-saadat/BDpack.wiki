@@ -3,18 +3,20 @@ In what follows, the terminology `< >` is used to specify the parts that should 
 
 ### Dependencies
 
-* **MPI compiler**:
+* **Compiling MPI program**:
 
-BDpack is parallelized using MPI and has been tested on several machines using OpenMPI MPI fortran compilers. Therefore, the user needs to make sure that the MPI libraries are installed on the machine. You can check whether you have it installed by typing:
+BDpack is parallelized using MPI and has been tested on several machines using Open MPI wrappers. Therefore, the user needs to make sure that the Open MPI libraries are installed on the machine. You can check whether you have it installed by typing, for instance:
 
 ```
 $ mpif90 --version
 ```
-It is possible that you have `MPI` libraries installed, but you need to `export` the address to the directory `bin` which contains the binary files of `MPI` implementation. Equivalently, the explicit address can be used when an MPI binary file is invoked, i.e., `<Address to the bin directory of MPI>/mpif90 --version`. The base level compiler of `mpif90` can be intel compiler `ifort` or GNU compiler `gfortran` or any other compiler. You can switch between the two by using `$ export OMPI_FC=<The desired compiler>`. For more recent Open MPI library versions, `mpiifort` is used for intel compiler and `mpif90` is considered for GNU compiler. Please consult [Open MPI website](https://www.open-mpi.org/) to get the most updated information in this regard. In the rest of this documenation, it is assumed that `mpif90` is used as MPI compiler.
+It is possible that you have Open MPI installed, but you need to `export` the address to the directory `bin` which contains the binary files of OpenMPI implementation. Equivalently, the explicit address can be used when an MPI binary file is invoked, i.e., `<Address to the bin directory of OpenMPI>/mpif90 --version`. The base level fortran compiler of `mpif90` can be intel compiler `ifort` or GNU compiler `gfortran` or any other compiler. You can switch between the two by using `$ export OMPI_FC=<The desired compiler>`. Please consult [Open MPI website](https://www.open-mpi.org/) to get the most updated information in this regard. In the rest of this documenation, it is assumed that `mpif90` is used as MPI compiler.
 
 It is essential to compile BDpack with the same (or compatible) compiler which is used for making MPI libraries. Please consult [Open MPI website](https://www.open-mpi.org/) if you wish to recompile the MPI libraries.
 
-If there are more than one version of intel compiler on you machine and you wish to use a specific one, consider using `$ source <Address to intel>/bin/ifortvars.sh intel64`. The same result can be achieved for GNU compilers using `update-alternatives` command. 
+If there are more than one version of intel compiler on you machine and you wish to use a specific one, consider using `$ source <Address to intel>/bin/ifortvars.sh intel64`. The same result can be achieved for GNU compilers using `update-alternatives` command.
+
+It should be noted that BDpack was also tested with intel's MPI tools and `mpiifort` wrapper compiler.
 
 * **Intel math kernel library (MKL)**:
 
@@ -41,7 +43,7 @@ For complete installation of the package, the following steps should be performe
 $ mkdir ./BDpack | tar -xf <tar file> -C ./BDpack --strip-components=1
 ```
 
-3- Make sure that `mpif90` is installed on your machine:
+3- Make sure that MPI is installed on your machine:
 ```
 $ mpif90 --version
 ```

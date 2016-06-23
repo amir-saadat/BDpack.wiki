@@ -27,6 +27,7 @@ initmode  | denotes the initial state of the configuration, **st** is for starti
 tend      | end time in units of chain relaxation time | real | 10.0
 tss       | steady state time in units of chain relaxation time | real | 5.0
 trst      | (Only **rst** initmode) time prior to restarting the simulation in units of chain relaxation time | real | 0.0
+ndt       | total number of time steps (d*t*) to be considered. | integer | 1
 dt        | the range of time step size, initial and final values and the method of spacing (**Linear** or **Log**) | real/character | 0.01
 tol       | the convergence criteria for second corrector step of predictor corrector scheme | real | 1.e-4
 nroots    | number of roots used in constructing look-up table | integer | 10^6

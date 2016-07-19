@@ -10,13 +10,15 @@ The governing equations and numerical algorithms for infinitely dilute solution 
 
 * **Configuration parameters**
 
+**Note**: For Comb topology, nseg_ar should be specified prior to Arms.
+
 Parameter | Description | Type | Default
 --------- | ----------- | ---- | -------
 nchain    | total number of chains | integer | U
 nseg      | total number of segments of one chain | integer | U
 tplgy     | topology of the chain, currently **Linear** is implemented and tested. **Comb** topology is implemented but not tested. | character | Linear
-Arms      | (Only **Comb** topology) the first entry is the number of arms followed with the bead at which the arms are grafted. For example, 3 2 4 5 specifies a chain with 3 arms which are located at beads 2, 4, and 5 | integer | U
 nseg_ar   | (Only **Comb** topology) number of segments in arms | integer | U
+Arms      | (Only **Comb** topology) the first entry is the number of arms followed with the bead at which the arms are grafted. For example, 3 2 4 5 specifies a chain with 3 arms which are located at beads 2, 4, and 5 | integer | U
 Rel-Model | the model which accounts for dimensionless longest relaxation time: **Rouse**, **Zimm**, **Tanner**, and **Self** are the options. If **Self** is selected, its value should be provided as the next entry | character | Rouse
 
 * **Stochastic differential equation (SDE) parameters**

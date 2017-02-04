@@ -43,6 +43,12 @@ For complete installation of the package, the following steps should be performe
 $ mkdir ./BDpack | tar -xf <tar file> -C ./BDpack --strip-components=1
 ```
 
+Alternatively, it is possible to clone the repository directly from github:
+
+```
+$ git clone https://github.com/amir-saadat/BDpack
+```
+
 3- Make sure that MPI is installed on your machine:
 ```
 $ mpif90 --version

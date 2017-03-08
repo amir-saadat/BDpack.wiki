@@ -30,7 +30,15 @@ As expected a Gaussian distribution is obtained. Moreover, the PDF for segmental
 
 ### Example 2: Simulations of Hookean dumbells in the presence of HI:
 
-In this example, various material functions for an ensemble of 50000 Hookean dumbells with hydrodynamic interaction in theta-solvent under steady shear flow are predicted. The pre-averaged Oseen-Burgers (Zimm) tensor and Rotne-Prager-Yamakawa (RPY) tensor with *h**=0.15 are assumed. The input file for this example is provided in `BDpack/projects/example_2/`. In this directory, type:
+In this example, various material functions for an ensemble of 50000 Hookean dumbells with hydrodynamic interaction in theta-solvent under steady shear flow are predicted. The pre-averaged Oseen-Burgers (Zimm) tensor and Rotne-Prager-Yamakawa (RPY) tensor with *h**=0.15 are assumed. The input file for this example is provided in `BDpack/projects/example_2/`. 
+
+First, an initial configuration is generated for an ensemble of 50000 Hookean springs. In the directory `data` type:
+
+```
+  $../../../bin/cnfgen --file q.st.dat --nCh 50000 --nSeg 1
+```
+
+Next, type:
 
 ```
   $mpirun -np <No. processes> ../../bin/BDpack

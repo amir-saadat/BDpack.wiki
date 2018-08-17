@@ -6,7 +6,7 @@
   + Tutorials
     - [[Dilute Linear Polymers|https://github.com/amir-saadat/BDpack/wiki/Tutorials-(DiluteLinear)]]
     - [[Dilute Comb Polymers|https://github.com/amir-saadat/BDpack/wiki/Tutorials-(DiluteComb)]]
-    - [[Semi-dilute Linear Polymers|https://github.com/amir-saadat/BDpack/wiki/Tutorials-(Semidilute)]]
+    - [[Semi-dilute Linear Polymers|https://github.com/amir-saadat/BDpack/wiki/Tutorials-(SemidiluteLinear)]]
 * [[Citation|https://github.com/amir-saadat/BDpack/wiki/Citation]]
 * [[Publications|https://github.com/amir-saadat/BDpack/wiki/Publications]]
 * [[License|https://github.com/amir-saadat/BDpack/wiki/License]]

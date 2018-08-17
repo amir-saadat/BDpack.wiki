@@ -4,8 +4,9 @@
     - [[Dilute|https://github.com/amir-saadat/BDpack/wiki/User-Inputs-(Dilute)]]
     - [[Semi-dilute|https://github.com/amir-saadat/BDpack/wiki/User-Inputs-(Semidilute)]]
   + Tutorials
-    - [[Dilute|https://github.com/amir-saadat/BDpack/wiki/Tutorials-(Dilute)]]
-    - [[Semi-dilute|https://github.com/amir-saadat/BDpack/wiki/Tutorials-(Semidilute)]]
+    - [[Dilute Linear Polymers|https://github.com/amir-saadat/BDpack/wiki/Tutorials-(DiluteLinear)]]
+    - [[Dilute Comb Polymers|https://github.com/amir-saadat/BDpack/wiki/Tutorials-(DiluteComb)]]
+    - [[Semi-dilute Linear Polymers|https://github.com/amir-saadat/BDpack/wiki/Tutorials-(Semidilute)]]
 * [[Citation|https://github.com/amir-saadat/BDpack/wiki/Citation]]
 * [[Publications|https://github.com/amir-saadat/BDpack/wiki/Publications]]
 * [[License|https://github.com/amir-saadat/BDpack/wiki/License]]

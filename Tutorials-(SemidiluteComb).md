@@ -1,3 +1,3 @@
 Semi-dilute comb polymers:
 
-[[https://github.com/amir-saadat/BDpack/blob/master/projects/semidilute_linear/semidilute_comb.gif]]
+[[https://github.com/amir-saadat/BDpack/blob/master/projects/semidilute_comb/semidilute_comb.gif]]

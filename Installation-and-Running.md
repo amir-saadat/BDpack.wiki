@@ -19,7 +19,7 @@ If there are more than one version of intel compiler on you machine and you wish
 It should be noted that BDpack was also tested with intel's MPI tools and `mpiifort` wrapper compiler.
 
 * **Intel math kernel library (MKL)**:
-
+ 
 The BDpack program uses MKL, i.e., levels 1-3 of MKL_BLAS and MKL_LAPACK to perform the large scale linear algebra.
 
 MKL can be accessed free of charge for individual use. Please consult the [intel free software tools](https://software.intel.com/en-us/qualify-for-free-software) for more information. For students, the software tools contain MKL and intel compilers.
@@ -27,7 +27,7 @@ Due to extensive application of MKL, the package works best if `mpif90` is used 
 
 To install the package, the user has to make sure that MKL is installed properly. The root directory of MKL may be automatically saved in the macro `MKLROOT` which can be checked by typing `$ echo $MKLROOT`. If it is not detected, the address to MKL directory will be specified explicitly as explained in the step by step installation below.
 
-It is essential to compile BDpack with the same (or compatible) compiler which is used for making MKL libraries `mkl_blas95_lp64.a` and `mkl_lapack95_lp64.a`. Otherwise, these two libraries should be recompiled using the appropriate source codes which are located in `interfaces/blas95` and `interfaces/lapack95` subdirectory of MKL root directory, respectively.
+It is essential to compile BDpack with the same (or compatible) compiler which is used for making MKL libraries `mkl_blas95_lp64.a` and `mkl_lapack95_lp64.a`. Otherwise, these two libraries should be recompiled using the appropriate source codes which are located in `interfaces/blas95` and `interfaces/lapack95` subdirectory of MKL root directory, respectively. Visit [intel website](https://software.intel.com/en-us/qualify-for-free-software) for further information about this.
 
 Moreover, due to dependency of fortran `.mod` files on compiler type and version, the files `blas95.mod`, `lapack95.mod`, `f95_precision.mod` may need to be regenerated and transferred to `<MKL root>/include/intel64/lp64/`. This can be done by compiling `blas.f90` and `lapack.f90` files which can be accessed in `<MKL root>/include`.
 

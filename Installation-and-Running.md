@@ -31,6 +31,8 @@ It is essential to compile BDpack with the same (or compatible) compiler which i
 
 Moreover, due to dependency of fortran `.mod` files on compiler type and version, the files `blas95.mod`, `lapack95.mod`, `f95_precision.mod` may need to be regenerated and transferred to `<MKL root>/include/intel64/lp64/`. This can be done by compiling `blas.f90` and `lapack.f90` files which can be accessed in `<MKL root>/include`.
 
+**Note:** If you are working on a computing cluster as a user, it is likely that the intel package is already installed (for instance, you can double-check with `module avail intel`). In that case, you just need to make a new directory in your home directory and when you are selecting a path during the recompilation of the dependency modules mentioned above.
+
 ### Step by step installation
 
 For complete installation of the package, the following steps should be performed:

@@ -31,7 +31,24 @@ It is essential to compile BDpack with the same (or compatible) compiler which i
 
 Moreover, due to dependency of fortran `.mod` files on compiler type and version, the files `blas95.mod`, `lapack95.mod`, `f95_precision.mod` may need to be regenerated and transferred to `<MKL root>/include/intel64/lp64/`. This can be done by compiling `blas.f90` and `lapack.f90` files which can be accessed in `<MKL root>/include`.
 
-**Note:** If you are working on a computing cluster as a user, it is likely that the intel package is already installed (for instance, you can double-check with `module avail intel`). In that case, you just need to make a new directory in your home directory and when you are selecting a path during the recompilation of the dependency modules mentioned above.
+***
+
+**Note1:** If you are working on a computing cluster as a user, it is likely that the intel package is already installed (for instance, you can double-check with `module avail intel`). In that case, you just need to make a new directory in your home directory and point to that when you are selecting a path during the recompilation of the dependency modules mentioned above. For instance, for recompilation using `pgi` Fortran compiler, navigate to the directory that contains the source code for the modules, i.e., `$MKLROOT/interfaces/blas95`, then run
+```
+$ make INSTALL_DIR=$HOMEDIR/mkl_pgi FC=pgf95
+```
+Do the same for lapack95 directory. Navigate to `$MKLROOT/interfaces/lapack95`. However, make sure to compile in a separate directory
+```
+$ make INSTALL_DIR=$HOMEDIR/mkl_pgi_lapack FC=pgf95
+```
+For some unclear reason, if you use the same directory, it doesn't copy the lapack95.mod to the include directory. Once both recompilations are complete, move the module files and library files generated in mkl_pgi_lapack to mkl_pgi and remove mkl_pgi_lapack:
+```
+$ cp $HOMEDIR/mkl_pgi_lapack/include/intel64/lp64/*.mod $HOMEDIR/mkl_pgi/include/intel64/lp64/
+$ cp $HOMEDIR/mkl_pgi_lapack/lib/intel64/* $HOMEDIR/mkl_pgi/lib/intel64/
+$ rm $HOMEDIR/mkl_pgi_lapack/ -rf
+```
+***
+
 
 ### Step by step installation
 

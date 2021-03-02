@@ -76,6 +76,10 @@ If you wish to use intel compiler, use:
 ```
 $ export OMPI_FC=ifort
 ```
+or
+```
+$ export I_MPI_F90=ifort
+```
 and for gnu compiler, use:
 ```
 $ export OMPI_FC=gfortran

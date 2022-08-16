@@ -1,4 +1,10 @@
-* "[Brownian dynamics simulation of nanoparticles and polymers with applications in drug delivery](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=quK4h8oAAAAJ&sortby=pubdate&citation_for_view=quK4h8oAAAAJ:8k81kl-MbHgC)"
+* "Extravasation of PEGylated Spherical Nanoparticles through a Circular Pore of Similar Size",
+T. Y. Lin, S. H. Klass, M. B. Francis, E. S. G. Shaqfeh, [*Macromolecules*, 53 (8), 2991-3006 (2020)](https://pubs.acs.org/doi/abs/10.1021/acs.macromol.0c00187)
+
+* "Brownian dynamics simulation of nanoparticles and polymers with applications in drug delivery", T. Y. Lin [PhD thesis](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=quK4h8oAAAAJ&sortby=pubdate&citation_for_view=quK4h8oAAAAJ:8k81kl-MbHgC) 2020.
+
+* "Large Scale Brownian Dynamics Simulation of Dilute and
+Semidilute Polymeric Solutions", A. Saadat [PhD thesis](https://trace.tennessee.edu/cgi/viewcontent.cgi?article=5564&context=utk_graddiss) 2016.
 
 * "Stretching dynamics of single comb polymers in extensional flow",
 D. J. Mai*, A. Saadat*, B. Khomami, C. M. Schroeder, [*Macromolecules*, 51 (4), 1507-1517 (2018)](https://pubs.acs.org/doi/abs/10.1021/acs.macromol.7b02759).

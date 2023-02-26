@@ -22,7 +22,7 @@ It should be noted that BDpack was also tested with intel's MPI tools and `mpiif
  
 The BDpack program uses MKL, i.e., levels 1-3 of MKL_BLAS and MKL_LAPACK to perform the large scale linear algebra.
 
-MKL can be accessed free of charge for individual use. Please consult the [intel free software tools](https://software.intel.com/en-us/qualify-for-free-software) for more information. For students, the software tools contain MKL and intel compilers.
+MKL can be accessed free of charge for individual use. Please consult [Intel® oneAPI HPC Toolkit](https://software.intel.com/content/www/us/en/develop/tools/oneapi/hpc-toolkit.html) which contains both intel MPI compilers and MKL.
 Due to extensive application of MKL, the package works best if `mpif90` is used with intel fortran compiler and intel processors. However, gnu compiler can be used as well.
 
 To install the package, the user has to make sure that MKL is installed properly. The root directory of MKL may be automatically saved in the macro `MKLROOT` which can be checked by typing `$ echo $MKLROOT`. If it is not detected, the address to MKL directory will be specified explicitly as explained in the step by step installation below.

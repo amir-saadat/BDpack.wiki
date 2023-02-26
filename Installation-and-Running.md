@@ -27,7 +27,7 @@ Due to extensive application of MKL, the package works best if `mpif90` is used 
 
 To install the package, the user has to make sure that MKL is installed properly. The root directory of MKL may be automatically saved in the macro `MKLROOT` which can be checked by typing `$ echo $MKLROOT`. If it is not detected, the address to MKL directory will be specified explicitly as explained in the step by step installation below. If Intel oneAPI toolkit was successfully installed, use
 ```
-. ~/intel/oneapi/setvars.sh`
+. ~/intel/oneapi/setvars.sh
 ```
 to add all necessary environment variables including $MKLROOT and intel compilers.
 
@@ -37,7 +37,7 @@ Moreover, due to dependency of fortran `.mod` files on compiler type and version
 
 ***
 
-**Note1:** If you are working on a computing cluster as a user, it is likely that the intel package is already installed (for instance, you can double-check with `module avail intel`). In that case, you just need to make a new directory in your home directory and point to that when you are selecting a path during the recompilation of the dependency modules mentioned above. For instance, for recompilation using `pgi` Fortran compiler, navigate to the directory that contains the source code for the modules, i.e., `$MKLROOT/interfaces/blas95`, then run
+**Note:** If you are working on a computing cluster as a user, it is likely that the intel package is already installed (for instance, you can double-check with `module avail intel`). In that case, you just need to make a new directory in your home directory and point to that when you are selecting a path during the recompilation of the dependency modules mentioned above. For instance, for recompilation using `pgi` Fortran compiler, navigate to the directory that contains the source code for the modules, i.e., `$MKLROOT/interfaces/blas95`, then run
 ```
 $ make INSTALL_DIR=$HOMEDIR/mkl_pgi FC=pgf95
 ```

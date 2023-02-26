@@ -55,7 +55,7 @@ File name | Content
 Note that all material functions are in nondimensional form [[Saadat and Khomami (2014)](http://dx.doi.org/10.1063/1.4873999)]. The exact same simulations were performed by [Zylka and &Ouml;ttinger (1989)](http://dx.doi.org/10.1063/1.456690). BDpack results are in excellent agreement with 
 Figs. 1, 2, and 3 of their article.
 
-<img src="https://github.com/amir-saadat/BDpack/blob/master/projects/example_2/data/dumbell.png" width="300">
+<img src="https://github.com/amir-saadat/BDpack/blob/main/projects/example_2/data/dumbell.png" width="300">
 
 
 
@@ -101,4 +101,4 @@ and steady state fractional extension:
   $mpirun -np <No. processes> ../../bin/BDpack inp3.dat
 ```
 
-<img src="https://github.com/amir-saadat/BDpack/blob/master/projects/example_3/data/cs.png" width="500">
+<img src="https://github.com/amir-saadat/BDpack/blob/main/projects/example_3/data/cs.png" width="500">

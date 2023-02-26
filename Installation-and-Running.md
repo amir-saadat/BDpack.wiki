@@ -25,7 +25,11 @@ The BDpack program uses MKL, i.e., levels 1-3 of MKL_BLAS and MKL_LAPACK to perf
 MKL can be accessed free of charge for individual use. Please consult [Intel® oneAPI HPC Toolkit](https://software.intel.com/content/www/us/en/develop/tools/oneapi/hpc-toolkit.html) which contains both intel MPI compilers and MKL.
 Due to extensive application of MKL, the package works best if `mpif90` is used with intel fortran compiler and intel processors. However, gnu compiler can be used as well.
 
-To install the package, the user has to make sure that MKL is installed properly. The root directory of MKL may be automatically saved in the macro `MKLROOT` which can be checked by typing `$ echo $MKLROOT`. If it is not detected, the address to MKL directory will be specified explicitly as explained in the step by step installation below.
+To install the package, the user has to make sure that MKL is installed properly. The root directory of MKL may be automatically saved in the macro `MKLROOT` which can be checked by typing `$ echo $MKLROOT`. If it is not detected, the address to MKL directory will be specified explicitly as explained in the step by step installation below. If Intel oneAPI toolkit was successfully installed, use
+```
+. ~/intel/oneapi/setvars.sh`
+```
+to add all necessary environment variables including $MKLROOT and intel compilers.
 
 It is essential to compile BDpack with the same (or compatible) compiler which is used for making MKL libraries `mkl_blas95_lp64.a` and `mkl_lapack95_lp64.a`. Otherwise, these two libraries should be recompiled using the appropriate source codes which are located in `interfaces/blas95` and `interfaces/lapack95` subdirectory of MKL root directory, respectively. Visit [intel website](https://software.intel.com/en-us/mkl-linux-developer-guide-fortran-95-interfaces-to-lapack-and-blas) for further information about this.
 
